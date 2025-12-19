@@ -1,0 +1,16 @@
+
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Google secrets (CRITICAL)
+backend/credentials/client_secret.json
+backend/token.json
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
