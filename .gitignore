@@ -14,3 +14,10 @@ backend/token.json
 # OS files
 .DS_Store
 Thumbs.db
+
+# Google OAuth secrets
+backend/token.json
+backend/credentials/client_secret.json
+
+# Environment files
+.env
